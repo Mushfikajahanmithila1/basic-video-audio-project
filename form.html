@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first form</title>
+    <style>
+        label{
+            display: block;
+            margin-bottom: 10px;
+        }
+    </style>
+    <link rel="stylesheet" href="nav.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Index</a></li>
+                <li><a href="form.html">Form</a></li>
+                <li><a href="table.html">Table</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <form>
+            <label for="name">Your name:
+                <input type="text"> 
+            </label>
+            <label for="password">Your password:
+                <input type="password" placeholder="enter your password">
+            </label>
+            <fieldset>
+                <legend> Choose a place </legend>
+                <label for="place">
+                    <input type="radio" name="place" id="Dhaka">Dhaka
+                    <br>
+                    <input type="radio" name="place" id="Khulna">Khulna
+                    <br>
+                    <input type="radio" name="place" id="Rangpur">Rangpur
+                </label>
+            </fieldset>
+            <fieldset>
+                <legend> Choose a drink </legend>
+                <label for= "drink">
+                    <input type="checkbox" name="drink" id="Cold drinks"> Cold drinks
+                    <br>
+                    <input type="checkbox" name="drink" id="Soft drinks"> Soft drinks
+                    <br>
+                    <input type="checkbox" name="drink" id="Fresh juice"> Fresh juice                             
+            </fieldset>
+             </label>
+                <label for="erase">
+                    <input type="reset" value="Reset">
+                    <input type="submit" value="Submit">
+                </label>
+        </form>
+    </main>
+</body>
+</html>
